@@ -5,13 +5,13 @@
 <!-- ===== HEADER WAVE ===== -->
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Sanjay%20Bharvad&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=GPU-Accelerated%20Computing%20%7C%20CUDA%20%7C%20Deep%20Learning%20Performance&descSize=20&descAlignY=58" alt="header"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:76B900&height=180&section=header&text=Sanjay%20Bharvad&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=GPU%20Performance%20Engineering%20%7C%20CUDA%20%7C%20Accelerated%20AI&descSize=20&descAlignY=58" alt="header"/>
 
 <!-- ===== ANIMATED TYPING ===== -->
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=26&pause=1000&color=6AD3F7&center=true&vCenter=true&width=760&lines=GPU-Accelerated+Computing+%7C+CUDA;CUDA+Kernel+Optimization+in+C%2B%2B;LLM+Inference+%26+Deep+Learning+Performance;MS+Data+Science+%40+San+Jose+State+University)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=26&pause=1000&color=76B900&center=true&vCenter=true&width=760&lines=I+make+deep+learning+run+faster+on+GPUs;CUDA+Kernels+%7C+Tensor+Cores+%7C+Mixed+Precision;Profile+first%2C+then+optimize%2C+then+measure+again;LLM+Inference+%26+Training+Acceleration;MS+Data+Science+%40+San+Jose+State+University)](https://git.io/typing-svg)
 
 <!-- ===== TOP BADGES ===== -->
-<img src="https://komarev.com/ghpvc/?username=sanjaybharvad007&label=Profile%20views&color=6AD3F7&style=flat" alt="profile views"/>
+<img src="https://komarev.com/ghpvc/?username=sanjaybharvad007&label=Profile%20views&color=76B900&style=flat" alt="profile views"/>
 <a href="https://github.com/sanjaybharvad007?tab=followers"><img src="https://img.shields.io/github/followers/sanjaybharvad007?label=Followers&style=social" alt="followers"/></a>
 
 </div>
@@ -20,14 +20,15 @@
 
 ## 👋 About Me
 
-I'm an **MS Data Science student at San Jose State University** *(Aug 2025 – May 2027)* focused on **GPU-accelerated computing, CUDA kernel optimization, and deep learning performance analysis**. I work close to the hardware: C++ and CUDA kernels, profiling with Nsight, and making training and inference faster without losing numerical accuracy.
+I make deep learning workloads run faster on GPUs. I'm an **MS Data Science student at San Jose State University** *(Aug 2025 – May 2027)* focused on **GPU-accelerated computing, CUDA kernel optimization, and deep learning performance analysis**. I work close to the hardware: C++ and CUDA kernels, profiling with Nsight, and speeding up training and inference without losing numerical accuracy.
+
+**Looking for:** full-time GPU performance / developer technology engineering roles starting **June 2027**.
 
 - ⚡ **CUDA kernels in C++**: shared-memory tiling, tensor cores, warp-level primitives
 - 🧠 **LLM inference acceleration**: fused attention, KV-cache optimization, quantization, mixed precision (FP16/BF16)
 - 🔬 **Performance analysis**: Nsight profiling, roofline analysis, memory-access and cache tuning, SIMD
 - 🧮 **Numerical computing**: linear algebra, GEMM, numerical methods
 - 🛠️ **Frameworks**: PyTorch, TensorRT, Triton, cuBLAS, cuDNN
-- 🎓 Graduating **May 2027**, available for full-time roles from **June 2027**
 - 📍 San Jose, CA
 - 📫 Reach me at **<sanjaybharvad0512@gmail.com>**
 
@@ -38,6 +39,16 @@ I'm an **MS Data Science student at San Jose State University** *(Aug 2025 – M
 - 🚀 CUDA kernels for LLM inference, benchmarked against the PyTorch baseline across batch sizes and sequence lengths
 - 📊 A GEMM and numerical kernel library in CUDA, with roofline analysis of compute and memory bounds
 - 🧵 Occupancy tuning: block and grid configurations, shared-memory usage, warp-level execution
+
+---
+
+## 🎯 How I Approach Performance Work
+
+1. **Measure before touching anything.** Profile with Nsight, find where the time and memory bandwidth actually go.
+2. **Know the bound.** Roofline analysis tells me whether a kernel is limited by compute or by memory, and how far it is from the hardware limit.
+3. **Fix the memory path first.** Tiling, shared memory, fused operations and cache-friendly access usually matter more than arithmetic.
+4. **Use the hardware.** Tensor cores, warp-level primitives, mixed precision (FP16/BF16).
+5. **Prove it.** Benchmark against a fair baseline (cuBLAS, PyTorch) across sizes, and check numerical accuracy every time.
 
 ---
 
@@ -130,6 +141,14 @@ CUDA kernels for LLM inference: fused attention with tensor-core matmul, KV-cach
 A GEMM and numerical kernel library in CUDA: tiled matrix multiplication with shared memory and tensor cores, warp-level optimization, mixed precision with validated numerical accuracy, and roofline analysis of compute and memory bounds.
 `C++` `CUDA` `cuBLAS` `Linear Algebra` `Tensor Cores`
 
+### [Instant Neural Graphics Primitives: Hash Encoding](https://github.com/sanjaybharvad007/instant-neural-graphics-primitives-hash-encoding)
+A from-scratch reproduction of the multiresolution hash encoding from NVIDIA Research's Instant NGP paper, with a hand-optimized C kernel for the hash-grid lookup (loop interchange took it from 0.59 to 1.91 Mpix/s), an equal-training-time comparison against a NeRF-style baseline, and a written record of what did not work.
+`Python` `PyTorch` `C` `OpenMP` `Neural Graphics`
+
+### [Denoising Diffusion Models from Scratch](https://github.com/sanjaybharvad007/denoising-diffusion-models-from-scratch)
+Diffusion model training and sampling implemented from first principles, with measured results and documented limitations.
+`Python` `PyTorch` `Generative AI`
+
 ### [ExchangeSim](https://github.com/sanjaybharvad007/ExchangeSim)
 Limit order book & matching engine in C++20 with price-time priority (the rule real exchanges use), partial fills, and O(1) cancels. Benchmarked at ~5.9M orders/sec, ~170ns per order.
 `C++20` `Low-Latency` `Systems`
@@ -160,10 +179,10 @@ Lock-free single-producer/single-consumer ring buffer with acquire/release memor
 
 <div align="center">
 
-### *"The best time to plant a tree was 20 years ago.*
-### *The second best time is now."*
+### *"Anyone can achieve success through dedication, hard work,*
+### *and the courage to dream big."*
 
-**— Proverb**
+**— Sanjay Bharvad**
 
 </div>
 
@@ -177,7 +196,7 @@ I'm always open to collaborating on **GPU computing, CUDA kernel optimization, o
 Got an idea, a role, or just want to talk shop? My inbox is open.
 
 <a href="mailto:sanjaybharvad0512@gmail.com">
-<img src="https://img.shields.io/badge/Say%20Hello-6AD3F7?style=for-the-badge&logo=gmail&logoColor=white" alt="say hello"/>
+<img src="https://img.shields.io/badge/Say%20Hello-76B900?style=for-the-badge&logo=gmail&logoColor=white" alt="say hello"/>
 </a>
 <a href="https://www.linkedin.com/in/sanjay-bharvad-70b1a724a/">
 <img src="https://img.shields.io/badge/Connect%20on%20LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="connect"/>
@@ -190,7 +209,7 @@ Got an idea, a role, or just want to talk shop? My inbox is open.
 <!-- ===== FOOTER WAVE ===== -->
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=100&section=footer" alt="footer"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:76B900&height=100&section=footer" alt="footer"/>
 
 **Thanks for stopping by! Feel free to connect with me on [LinkedIn](https://www.linkedin.com/in/sanjay-bharvad-70b1a724a/).**
 
