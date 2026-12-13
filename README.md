@@ -5,10 +5,10 @@
 <!-- ===== HEADER WAVE ===== -->
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Sanjay%20Bharvad&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Software%20Engineer%20%7C%20Data%20Engineer&descSize=20&descAlignY=58" alt="header"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Sanjay%20Bharvad&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=GPU-Accelerated%20Computing%20%7C%20CUDA%20%7C%20Deep%20Learning%20Performance&descSize=20&descAlignY=58" alt="header"/>
 
 <!-- ===== ANIMATED TYPING ===== -->
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=26&pause=1000&color=6AD3F7&center=true&vCenter=true&width=700&lines=Software+Engineer+%7C+Data+Engineer;Building+Distributed+Systems+%26+Data+Pipelines;C%2B%2B+Systems+%2B+Python+at+Scale;MS+Data+Science+%40+San+Jose+State+University)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=26&pause=1000&color=6AD3F7&center=true&vCenter=true&width=760&lines=GPU-Accelerated+Computing+%7C+CUDA;CUDA+Kernel+Optimization+in+C%2B%2B;LLM+Inference+%26+Deep+Learning+Performance;MS+Data+Science+%40+San+Jose+State+University)](https://git.io/typing-svg)
 
 <!-- ===== TOP BADGES ===== -->
 <img src="https://komarev.com/ghpvc/?username=sanjaybharvad007&label=Profile%20views&color=6AD3F7&style=flat" alt="profile views"/>
@@ -20,22 +20,24 @@
 
 ## 👋 About Me
 
-I'm a **Software Engineer / AI Engineer** and **MS Data Science student at San Jose State University** *(Aug 2025 – May 2027)*. I like turning messy, ambiguous problems into reliable systems — from low-level C++ write paths to end-to-end data pipelines.
+I'm an **MS Data Science student at San Jose State University** *(Aug 2025 – May 2027)* focused on **GPU-accelerated computing, CUDA kernel optimization, and deep learning performance analysis**. I work close to the hardware: C++ and CUDA kernels, profiling with Nsight, and making training and inference faster without losing numerical accuracy.
 
-- 🔄 Comfortable across the full data path: **ingestion → transformation → warehouse → serving**
-- ❄️ Build **ETL pipelines** that load market data into **Snowflake** via the Alpha Vantage API
-- ⚙️ Low-level **C++ systems** work: buffered I/O, thread safety, high-throughput write paths
-- 📦 **Distributed processing** with batching, retries, and fault tolerance
-- 🎓 **MS Data Science** @ San Jose State University *(Aug 2025 – May 2027)*
-- 📫 Reach me at **<sanjaybharvad1312@gmail.com>**
+- ⚡ **CUDA kernels in C++**: shared-memory tiling, tensor cores, warp-level primitives
+- 🧠 **LLM inference acceleration**: fused attention, KV-cache optimization, quantization, mixed precision (FP16/BF16)
+- 🔬 **Performance analysis**: Nsight profiling, roofline analysis, memory-access and cache tuning, SIMD
+- 🧮 **Numerical computing**: linear algebra, GEMM, numerical methods
+- 🛠️ **Frameworks**: PyTorch, TensorRT, Triton, cuBLAS, cuDNN
+- 🎓 Graduating **May 2027**, available for full-time roles from **June 2027**
+- 📍 San Jose, CA
+- 📫 Reach me at **<sanjaybharvad0512@gmail.com>**
 
 ---
 
 ## 🌱 What I'm Working On
 
-- 🚀 Scaling my distributed data pipeline to handle streaming + batch workloads
-- 📊 Deepening my work with **Snowflake, Airflow, and dbt** for production-grade ETL
-- 🧵 Sharpening **C++ concurrency** and high-performance systems design
+- 🚀 CUDA kernels for LLM inference, benchmarked against the PyTorch baseline across batch sizes and sequence lengths
+- 📊 A GEMM and numerical kernel library in CUDA, with roofline analysis of compute and memory bounds
+- 🧵 Occupancy tuning: block and grid configurations, shared-memory usage, warp-level execution
 
 ---
 
@@ -48,7 +50,7 @@ I'm a **Software Engineer / AI Engineer** and **MS Data Science student at San J
 <a href="https://github.com/sanjaybharvad007" target="_blank">
 <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
 </a>
-<a href="mailto:sanjaybharvad1312@gmail.com" target="_blank">
+<a href="mailto:sanjaybharvad0512@gmail.com" target="_blank">
 <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
 </a>
 </p>
@@ -59,49 +61,74 @@ I'm a **Software Engineer / AI Engineer** and **MS Data Science student at San J
 
 ### Languages
 <p>
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
 <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white"/>
-<img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white"/>
-<img src="https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=openjdk&logoColor=white"/>
+<img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black"/>
+<img src="https://img.shields.io/badge/CUDA-76B900?style=for-the-badge&logo=nvidia&logoColor=white"/>
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/PTX-76B900?style=for-the-badge&logo=nvidia&logoColor=white"/>
+<img src="https://img.shields.io/badge/Assembly-6E4C13?style=for-the-badge&logo=assemblyscript&logoColor=white"/>
 <img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white"/>
 </p>
 
-### Data Engineering &amp; Warehousing
+### GPU &amp; Parallel Computing
 <p>
-<img src="https://img.shields.io/badge/Snowflake-29B5E8?style=for-the-badge&logo=snowflake&logoColor=white"/>
-<img src="https://img.shields.io/badge/Airflow-017CEE?style=for-the-badge&logo=apacheairflow&logoColor=white"/>
-<img src="https://img.shields.io/badge/Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white"/>
-<img src="https://img.shields.io/badge/Spark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white"/>
-<img src="https://img.shields.io/badge/dbt-FF694B?style=for-the-badge&logo=dbt&logoColor=white"/>
+<img src="https://img.shields.io/badge/CUDA-76B900?style=for-the-badge&logo=nvidia&logoColor=white"/>
+<img src="https://img.shields.io/badge/Tensor%20Cores-76B900?style=for-the-badge&logo=nvidia&logoColor=white"/>
+<img src="https://img.shields.io/badge/Warp--Level%20Primitives-76B900?style=for-the-badge&logo=nvidia&logoColor=white"/>
+<img src="https://img.shields.io/badge/NCCL-76B900?style=for-the-badge&logo=nvidia&logoColor=white"/>
+<img src="https://img.shields.io/badge/Parallel%20Programming-333333?style=for-the-badge"/>
 </p>
 
-### Backend &amp; Systems
+### Performance
 <p>
-<img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white"/>
-<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
-<img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white"/>
+<img src="https://img.shields.io/badge/Nsight-76B900?style=for-the-badge&logo=nvidia&logoColor=white"/>
+<img src="https://img.shields.io/badge/Kernel%20Optimization-333333?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Roofline%20Analysis-333333?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/SIMD-333333?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Cache%20Optimization-333333?style=for-the-badge"/>
+</p>
+
+### ML Frameworks &amp; Generative AI
+<p>
+<img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white"/>
+<img src="https://img.shields.io/badge/TensorRT-76B900?style=for-the-badge&logo=nvidia&logoColor=white"/>
+<img src="https://img.shields.io/badge/Triton-76B900?style=for-the-badge&logo=nvidia&logoColor=white"/>
+<img src="https://img.shields.io/badge/cuBLAS-76B900?style=for-the-badge&logo=nvidia&logoColor=white"/>
+<img src="https://img.shields.io/badge/cuDNN-76B900?style=for-the-badge&logo=nvidia&logoColor=white"/>
+<img src="https://img.shields.io/badge/LLMs-333333?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Diffusion%20Models-333333?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Quantization-333333?style=for-the-badge"/>
+</p>
+
+### Numerical Computing
+<p>
+<img src="https://img.shields.io/badge/Linear%20Algebra-333333?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/GEMM-333333?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Numerical%20Methods-333333?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Mixed%20Precision%20FP16%2FBF16-333333?style=for-the-badge"/>
+</p>
+
+### Systems &amp; Tools
+<p>
 <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black"/>
 <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
-</p>
-
-### Databases
-<p>
-<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white"/>
-<img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
-<img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white"/>
-<img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white"/>
-</p>
-
-### Data Science
-<p>
-<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
-<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
-<img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white"/>
-<img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white"/>
+<img src="https://img.shields.io/badge/CMake-064F8C?style=for-the-badge&logo=cmake&logoColor=white"/>
+<img src="https://img.shields.io/badge/GDB-A42E2B?style=for-the-badge&logo=gnu&logoColor=white"/>
+<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
+<img src="https://img.shields.io/badge/Multithreading-333333?style=for-the-badge"/>
 </p>
 
 ---
+
 ## 🚀 Featured Projects
+
+### LLM Inference Kernels
+CUDA kernels for LLM inference: fused attention with tensor-core matmul, KV-cache optimization, quantization and mixed precision, and memory-hierarchy tuning. Block and grid configurations, shared-memory usage and warp-level execution tuned for occupancy, guided by Nsight profiling and benchmarked against the PyTorch baseline across batch sizes and sequence lengths.
+`C++` `CUDA` `PyTorch` `TensorRT` `Attention` `Quantization` `Nsight`
+
+### GPU GEMM Optimization
+A GEMM and numerical kernel library in CUDA: tiled matrix multiplication with shared memory and tensor cores, warp-level optimization, mixed precision with validated numerical accuracy, and roofline analysis of compute and memory bounds.
+`C++` `CUDA` `cuBLAS` `Linear Algebra` `Tensor Cores`
 
 ### [ExchangeSim](https://github.com/sanjaybharvad007/ExchangeSim)
 Limit order book & matching engine in C++20 with price-time priority (the rule real exchanges use), partial fills, and O(1) cancels. Benchmarked at ~5.9M orders/sec, ~170ns per order.
@@ -111,33 +138,21 @@ Limit order book & matching engine in C++20 with price-time priority (the rule r
 Lock-free single-producer/single-consumer ring buffer with acquire/release memory ordering. Verified race-free under ThreadSanitizer; ~7x faster per operation than a mutex-based queue.
 `C++20` `Lock-Free` `Concurrency`
 
-### [shopflow](https://github.com/sanjaybharvad007/shopflow)
-Polyglot e-commerce microservices platform — Go gateway, Java order service, Python recommendations, C++ pricing engine, TypeScript storefront, and a SQL schema, wired together with Docker Compose.
-`Go` `Java` `Python` `C++` `TypeScript`
-
-### [hyperscale-infra](https://github.com/sanjaybharvad007/hyperscale-infra)
-Distributed job-processing system in Go: concurrent worker pool with retries and fault tolerance (race-detector verified), scaling from ~400 to ~6,500 jobs/sec. Ships with Kubernetes manifests and Terraform.
-`Go` `Kubernetes` `Terraform`
-
-### [llm-agentkit](https://github.com/sanjaybharvad007/llm-agentkit)
-From-scratch RAG pipeline and multi-agent orchestration toolkit on the OpenAI API — document chunking, embeddings, cosine-similarity retrieval, and a Planner → Researcher → Writer agent workflow.
-`Python` `OpenAI` `RAG`
-
-### [user-analytics](https://github.com/sanjaybharvad007/user-analytics)
-Product analytics & A/B testing platform with real statistical significance testing (Welch's t-test + chi-square), KPI metrics, funnel analysis, and optimized SQL.
-`Python` `SQL` `Statistics`
-
-### [kvstore](https://github.com/sanjaybharvad007/kvstore)
-A persistent key-value database built from scratch: an O(1) LRU cache (hashmap + doubly linked list), a write-ahead log, and crash recovery. ~188K writes/sec, ~478K reads/sec.
-`Python` `Data Structures` `Systems`
-
 ---
 
 ## 💼 Experience
 
-- **AI &amp; Infrastructure Engineering Intern** — Agevole Innovation *(Dec 2023 – Jun 2024)*: Built production ML pipelines in PyTorch/TensorFlow processing 50GB+ weekly on AWS; shipped full-stack features improving service reliability 43% and cutting latency 30%.
-- **Software Engineering Intern** — TatvaSoft *(Jun 2023 – Sep 2023)*: Delivered ML-integrated backend and full-stack features across 14 client SaaS engagements at 99.9% availability; optimized query performance 28%.
-- **Software Development Intern** — Prolog Infotech *(May 2023 – Jun 2023)*: Contributed Python/Java backend, AWS Lambda functions, and test suites to an enterprise AI platform — ranked top 5% of 200+ contributors.
+- **Software Engineer Intern** — Tata Consultancy Services, India *(Jul 2024 – Dec 2024)*: Developed performance-critical C++ and CUDA software to accelerate transformer inference in PyTorch; profiled GPU workloads with Nsight and tuned memory access, parallelism and compute utilization; implemented compute kernels with mixed precision while maintaining numerical accuracy.
+- **Accelerated Computing Engineer Intern** — Agevole Innovation, Ahmedabad, India *(Dec 2023 – Jun 2024)*: Wrote CUDA kernels for deep learning operations using shared-memory tiling and warp-level primitives; profiled and optimized training and inference pipelines with PyTorch and TensorRT, including GEMM and attention operations; applied SIMD vectorization and cache optimization.
+- **Software Engineering Intern** — TatvaSoft, India *(Jun 2023 – Sep 2023)*: Developed C++ and CUDA components used across 14 client projects; diagnosed a GPU kernel bottleneck causing 14% throughput loss under load, found the root cause with Nsight, optimized the memory access pattern, and validated the speedup.
+
+---
+
+## 🎓 Education
+
+- **M.S. in Data Science** — San Jose State University, San Jose, CA *(Aug 2025 – May 2027)*
+  Coursework: GPU Computing (CUDA), Computer Architecture, Parallel Computing, Deep Learning, Numerical Methods, Linear Algebra, Algorithms, High-Performance Computing
+- **B.S. in Information Technology** — Charotar University of Science and Technology, Gujarat, India *(May 2020 – Jun 2024)*
 
 ---
 
@@ -158,10 +173,10 @@ A persistent key-value database built from scratch: an O(1) LRU cache (hashmap +
 
 <div align="center">
 
-I'm always open to collaborating on **data engineering, distributed systems, or high-performance C++** projects.
+I'm always open to collaborating on **GPU computing, CUDA kernel optimization, or deep learning performance** projects.
 Got an idea, a role, or just want to talk shop? My inbox is open.
 
-<a href="mailto:sanjaybharvad1312@gmail.com">
+<a href="mailto:sanjaybharvad0512@gmail.com">
 <img src="https://img.shields.io/badge/Say%20Hello-6AD3F7?style=for-the-badge&logo=gmail&logoColor=white" alt="say hello"/>
 </a>
 <a href="https://www.linkedin.com/in/sanjay-bharvad-70b1a724a/">
